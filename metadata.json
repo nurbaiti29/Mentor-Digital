@@ -1,0 +1,6 @@
+{
+  "name": "Dashboard Tugas Harian Astro & AI Mentor",
+  "description": "Dashboard pengumpulan tugas harian Hari 1 hingga 7 dengan integrasi Google AI Studio Gemini, Cloudflare KV storage, analisis mentor ramah, dan klaim sertifikat kelulusan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
